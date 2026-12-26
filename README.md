@@ -107,6 +107,7 @@ A curated list of reinforcement learning (RL) for agents.
 - **Kimi k1.5**: Scaling Reinforcement Learning with LLMs [[Preprint'25]](https://arxiv.org/abs/2501.12599)
 
 ### Others
+- **S3Gym**: Can LLMs Turn Self-Testing and Self-Judging into Self-Improvement? [[Preprint'26]](https://arxiv.org/abs/2608.31100) – Interactive benchmark in seven text-based games with executable environment verifiers evaluating History ICL, score-conditioned Summary Memory, and parameter training.
 - **NeuroMAS**: NeuroMAS: Multi-Agent Systems as Neural Networks with Joint Reinforcement Learning [[Paper](https://openreview.net/pdf?id=psCz7NClif)] [[arXiv](https://arxiv.org/abs/2605.16757)] [[Code](https://github.com/haoranlustat/NeuroMAS)] – Role-free LLM agents in a layered text-passing topology, trained jointly with REINFORCE from a shared final reward; The First Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration (STAI-X 2026), Paper Award Honorable Mention.
 - **MOPD-Bench**: Benchmarking Multi-Teacher On-Policy Distillation for Practical Capability Consolidation [[Preprint'26]](https://arxiv.org/abs/2612.36522) [[Code]](https://github.com/aim-uofa/MOPD-Bench) [[Website]](https://aim-uofa.github.io/MOPD-Bench/)
 - **More Methods, Better Agents?** A Reality Check on Self-Distillation in Agentic Reinforcement Learning [[Preprint'26]](https://arxiv.org/abs/2610.19789) [[Code]](https://github.com/aim-uofa/Self-Distillation-AgentRL)
